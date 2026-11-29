@@ -35,14 +35,7 @@ if [ "$(id -un)" = 'sysmaint' ]; then
   exit 1
 fi
 
-kernel_cmdline=''
-if [ -f /proc/cmdline ]; then
-  kernel_cmdline="$(cat -- /proc/cmdline)"
-elif [ -f /proc/1/cmdline ]; then
-  kernel_cmdline="$(cat -- /proc/1/cmdline)"
-fi
-
-if [[ "${kernel_cmdline}" =~ 'boot-role=sysmaint' ]]; then
+if [ "$(get-kernel-param 'boot-role')" = 'sysmaint' ]; then
   printf '%s\n' "ERROR: Cannot log into full desktop session when booted in sysmaint session."
   light_sleep 5
   exit 1
