@@ -89,14 +89,14 @@ text_header_cli: str = (
 )
 
 ## No need for a loading_text_gui variant for CLI
-loading_text_gui: str = f"""{text_header_gui}<br/>
-<br/>
+loading_text_gui: str = f"""{text_header_gui}<br>
+<br>
 Livecheck is still loading information about the system's persistence \
 state."""
 
-iso_live_mode_text_gui: str = f"""{text_header_gui}<br/>
-<br/>
-<b>Live Mode Active:</b> <b>Yes</b> (ISO Live)<br/>
+iso_live_mode_text_gui: str = f"""{text_header_gui}<br>
+<br>
+<b>Live Mode Active:</b> <b>Yes</b> (ISO Live)<br>
 <b>Persistent Mode Active:</b> No
 <ul>
   <li>No changes will be made to disk.</li>
@@ -104,8 +104,8 @@ iso_live_mode_text_gui: str = f"""{text_header_gui}<br/>
 </ul>
 <a href="{kicksecure_wiki_homepage}/wiki/Live_Mode">\
 {kicksecure_wiki_homepage}/wiki/Live_Mode</a>
-<br/><u>This message can be safely ignored if only using this ISO to install \
-to the hard drive.</u><br/>"""
+<br><u>This message can be safely ignored if only using this ISO to install \
+to the hard drive.</u><br>"""
 
 iso_live_mode_text_cli: str = f"""{text_header_cli}
 
@@ -121,9 +121,9 @@ iso_live_mode_text_cli: str = f"""{text_header_cli}
 This message can be safely ignored if only using this ISO to install to the
 hard drive.{colors.reset}"""
 
-iso_semi_persistent_safe_mode_text_gui: str = f"""{text_header_gui}<br/>
-<br/>
-<b>Live Mode Active:</b> <b>Yes</b> (ISO Live semi-persistent)<br/>
+iso_semi_persistent_safe_mode_text_gui: str = f"""{text_header_gui}<br>
+<br>
+<b>Live Mode Active:</b> <b>Yes</b> (ISO Live semi-persistent)<br>
 <b>Persistent Mode Active:</b> <b>Yes</b> (removable media is mounted)
 <ul>
   <li>Changes to the system will be lost after a reboot. Changes to \
@@ -138,8 +138,8 @@ mounted to them:
 </ul>
 <a href="{kicksecure_wiki_homepage}/wiki/Live_Mode">\
 {kicksecure_wiki_homepage}/wiki/Live_Mode</a>
-<br/><u>This message can be safely ignored if only using this ISO to install \
-to the hard drive.</u><br/>"""
+<br><u>This message can be safely ignored if only using this ISO to install \
+to the hard drive.</u><br>"""
 
 iso_semi_persistent_safe_mode_text_cli: str = f"""{text_header_cli}
 
@@ -161,9 +161,9 @@ XXX_SAFE_WRITABLE_FILESYSTEMS_XXX
 This message can be safely ignored if only using this ISO to install to the
 hard drive.{colors.reset}"""
 
-iso_semi_persistent_danger_mode_text_gui: str = f"""{text_header_gui}<br/>
-<br/>
-<b>Live Mode Active:</b> <b>Yes</b> (ISO Live semi-persistent)<br/>
+iso_semi_persistent_danger_mode_text_gui: str = f"""{text_header_gui}<br>
+<br>
+<b>Live Mode Active:</b> <b>Yes</b> (ISO Live semi-persistent)<br>
 <b>Persistent Mode Active:</b> <b>Yes</b> (writable filesystems are mounted)
 <ul>
   <li>Changes to the system should be lost after a reboot, but this is not \
@@ -186,8 +186,8 @@ changes made will not persist through a reboot.</li>
 </ul>
 <a href="{kicksecure_wiki_homepage}/wiki/Live_Mode">\
 {kicksecure_wiki_homepage}/wiki/Live_Mode</a>
-<br/><u>This message can be safely ignored if only using this ISO to install \
-to the hard drive.</u><br/>"""
+<br><u>This message can be safely ignored if only using this ISO to install \
+to the hard drive.</u><br>"""
 
 iso_semi_persistent_danger_mode_text_cli: str = f"""{text_header_cli}
 
@@ -213,9 +213,9 @@ XXX_UNSAFE_WRITABLE_FILESYSTEMS_XXX
 This message can be safely ignored if only using this ISO to install to the
 hard drive.{colors.reset}"""
 
-live_mode_text_gui: str = f"""{text_header_gui}<br/>
-<br/>
-<b>Live Mode Active:</b> <b>Yes</b> (grub-live)<br/>
+live_mode_text_gui: str = f"""{text_header_gui}<br>
+<br>
+<b>Live Mode Active:</b> <b>Yes</b> (grub-live)<br>
 <b>Persistent Mode Active:</b> No
 <ul>
   <li>No changes will be made to disk.</li>
@@ -234,9 +234,9 @@ live_mode_text_cli: str = f"""{text_header_cli}
 
 {kicksecure_wiki_homepage}/wiki/Live_Mode"""
 
-read_only_mode_text_gui: str = f"""{text_header_gui}<br/>
-<br/>
-<b>Live Mode Active:</b> <b>Yes</b> (grub-live read-only)<br/>
+read_only_mode_text_gui: str = f"""{text_header_gui}<br>
+<br>
+<b>Live Mode Active:</b> <b>Yes</b> (grub-live read-only)<br>
 <b>Persistent Mode Active:</b> No
 <ul>
   <li>No changes will be made to disk.</li>
@@ -259,9 +259,9 @@ read_only_mode_text_cli: str = f"""{text_header_cli}
 
 {kicksecure_wiki_homepage}/wiki/Live_Mode"""
 
-semi_persistent_safe_mode_text_gui: str = f"""{text_header_gui}<br/>
-<br/>
-<b>Live Mode Active:</b> <b>Yes</b> (grub-live semi-persistent)<br/>
+semi_persistent_safe_mode_text_gui: str = f"""{text_header_gui}<br>
+<br>
+<b>Live Mode Active:</b> <b>Yes</b> (grub-live semi-persistent)<br>
 <b>Persistent Mode Active:</b> <b>Yes</b> (removable media is mounted)
 <ul>
   <li>Changes to the system will be lost after a reboot. Changes to \
@@ -292,9 +292,9 @@ XXX_SAFE_WRITABLE_FILESYSTEMS_XXX
 
 {kicksecure_wiki_homepage}/wiki/Live_Mode"""
 
-semi_persistent_danger_mode_text_gui: str = f"""{text_header_gui}<br/>
-<br/>
-<b>Live Mode Active:</b> <b>Yes</b> (grub-live semi-persistent)<br/>
+semi_persistent_danger_mode_text_gui: str = f"""{text_header_gui}<br>
+<br>
+<b>Live Mode Active:</b> <b>Yes</b> (grub-live semi-persistent)<br>
 <b>Persistent Mode Active:</b> <b>Yes</b> (writable filesystems are mounted)
 <ul>
   <li>Changes to the system should be lost after a reboot, but this is not \
@@ -338,17 +338,17 @@ XXX_UNSAFE_WRITABLE_FILESYSTEMS_XXX
 
 {kicksecure_wiki_homepage}/wiki/Live_Mode"""
 
-installing_distribution_text_gui: str = f"""{text_header_gui}<br/>
-<br/>
+installing_distribution_text_gui: str = f"""{text_header_gui}<br>
+<br>
 The system installer is currently installing this operating system."""
 
 installing_distribution_text_cli: str = f"""{text_header_cli}
 
 The system installer is currently installing this operating system."""
 
-persistent_mode_text_gui: str = f"""{text_header_gui}<br/>
-<br/>
-<b>Live Mode Active:</b> No<br/>
+persistent_mode_text_gui: str = f"""{text_header_gui}<br>
+<br>
+<b>Live Mode Active:</b> No<br>
 <b>Persistent Mode Active:</b> <b>Yes</b>
 <ul>
   <li>All changes to the disk will be preserved after a reboot.</li>
@@ -371,15 +371,15 @@ persistent_mode_text_cli: str = f"""{text_header_cli}
 
 {kicksecure_wiki_homepage}/wiki/Persistent_Mode"""
 
-error_live_mode_text_gui: str = f"""{text_header_gui}<br/>
-<br/>
+error_live_mode_text_gui: str = f"""{text_header_gui}<br>
+<br>
 <b><font color="red">ERROR</font></b>: The system's live state cannot be \
-determined!<br/>
-<br/>
+determined!<br>
+<br>
 Technical information: The script \
 <code>/usr/libexec/helper-scripts/live-mode.sh</code> exited with code \
-'XXX_EXIT_CODE_XXX'.<br/>
-<br/>
+'XXX_EXIT_CODE_XXX'.<br>
+<br>
 <code>live-mode.sh</code> output:
 <pre>
 XXX_SCRIPT_OUTPUT_XXX</pre>
@@ -397,15 +397,15 @@ with code 'XXX_EXIT_CODE_XXX'.
 XXX_SCRIPT_OUTPUT_XXX
 Please report this bug!"""
 
-error_gwfl_text_gui: str = f"""{text_header_gui}<br/>
-<br/>
+error_gwfl_text_gui: str = f"""{text_header_gui}<br>
+<br>
 <b><font color="red">ERROR</font></b>: The system's live state cannot be \
-determined!<br/>
-<br/>
+determined!<br>
+<br>
 Technical information: The script \
 <code>/usr/libexec/helper-scripts/get_writable_fs_lists.sh</code> exited \
-with code 'XXX_EXIT_CODE_XXX'.<br/>
-<br/>
+with code 'XXX_EXIT_CODE_XXX'.<br>
+<br>
 <code>get_writable_fs_lists.sh</code> output:
 <pre>
 XXX_SCRIPT_OUTPUT_XXX</pre>
@@ -424,15 +424,15 @@ Technical details: The script
 XXX_SCRIPT_OUTPUT_XXX
 Please report this bug!"""
 
-error_live_mode_invalid_output_text_gui: str = f"""{text_header_gui}<br/>
-<br/>
+error_live_mode_invalid_output_text_gui: str = f"""{text_header_gui}<br>
+<br>
 <b><font color="red">ERROR</font></b>: The system's live state cannot be \
-determined!<br/>
-<br/>
+determined!<br>
+<br>
 Technical information: The script \
 <code>/usr/libexec/helper-scripts/live-mode.sh</code> ran successfully, but \
-its output could not be parsed.<br/>
-<br/>
+its output could not be parsed.<br>
+<br>
 <code>live-mode.sh</code> output:
 <pre>
 XXX_SCRIPT_OUTPUT_XXX</pre>
@@ -450,15 +450,15 @@ successfully, but its output could not be parsed.
 XXX_SCRIPT_OUTPUT_XXX
 Please report this bug!"""
 
-error_gwfl_invalid_output_text_gui: str = f"""{text_header_gui}<br/>
-<br/>
+error_gwfl_invalid_output_text_gui: str = f"""{text_header_gui}<br>
+<br>
 <b><font color="red">ERROR</font></b>: The system's live state cannot be \
-determined!<br/>
-<br/>
+determined!<br>
+<br>
 Technical information: The script \
 <code>/usr/libexec/helper-scripts/get_writable_fs_lists.sh</code> ran \
-successfully, but its output could not be parsed.<br/>
-<br/>
+successfully, but its output could not be parsed.<br>
+<br>
 <code>get_writable_fs_lists.sh</code> output:
 <pre>
 XXX_SCRIPT_OUTPUT_XXX</pre>
